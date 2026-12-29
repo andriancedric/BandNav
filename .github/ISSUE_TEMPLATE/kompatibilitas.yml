@@ -1,0 +1,56 @@
+name: Uji kompatibilitas
+description: Laporkan hasil uji BandNav, baik berhasil maupun terkendala.
+title: "[Uji] Model gelang dan versi BandNav"
+body:
+  - type: markdown
+    attributes:
+      value: "Laporan ini publik. Jangan sertakan alamat, rute, isi notifikasi pribadi, nomor seri atau data akun. Gunakan contoh simulasi bila memungkinkan."
+  - type: dropdown
+    id: band
+    attributes:
+      label: Model gelang
+      options: [Huawei Band 7, Huawei Band 8, Huawei Band 9, Huawei Band 10, Huawei Band 11, Lainnya]
+    validations:
+      required: true
+  - type: input
+    id: perangkat
+    attributes:
+      label: Varian gelang, firmware, model HP dan versi Android
+      placeholder: "Tulis tidak diketahui bila versi firmware belum tersedia"
+    validations:
+      required: true
+  - type: input
+    id: aplikasi
+    attributes:
+      label: Versi BandNav, Huawei Health dan Google Maps
+    validations:
+      required: true
+  - type: dropdown
+    id: kanal
+    attributes:
+      label: Sumber instalasi
+      options: [Google Play, GitHub Releases, Lainnya]
+    validations:
+      required: true
+  - type: dropdown
+    id: skenario
+    attributes:
+      label: Skenario yang dicoba
+      multiple: true
+      options: [Instalasi, Pembaruan aplikasi, Uji band 68 detik, Manuver khusus, Lurus, Menuju, Bundaran, Tujuan, Google Maps langsung]
+    validations:
+      required: true
+  - type: dropdown
+    id: hasil
+    attributes:
+      label: Hasil keseluruhan
+      options: [Berhasil, Sebagian berhasil, Gagal, Instalasi diblokir]
+    validations:
+      required: true
+  - type: textarea
+    id: observasi
+    attributes:
+      label: Ringkasan uji dan hasil di gelang
+      description: Tempel ringkasan dari Uji band bila bersedia. Apakah pesan pertama dan pembaruan berikutnya masuk saat HP terkunci? Bagaimana simbol, potongan teks, getaran dan riwayat? Jika gagal, sebutkan langkah terakhir yang berhasil.
+    validations:
+      required: true
