@@ -37,7 +37,7 @@ body:
     attributes:
       label: Skenario yang dicoba
       multiple: true
-      options: [Instalasi, Pembaruan aplikasi, Uji band 68 detik, Manuver khusus, Lurus, Menuju, Bundaran, Tujuan, Google Maps langsung]
+      options: [Instalasi, Pembaruan aplikasi, Uji band 68 detik, Belok biasa, Manuver khusus, Lurus, Menuju, Bundaran, Tujuan, Google Maps langsung]
     validations:
       required: true
   - type: dropdown
