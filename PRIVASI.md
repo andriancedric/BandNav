@@ -1,4 +1,4 @@
-# Privasi BandNav v0.3.0 Beta
+# Privasi BandNav v0.3.1 Beta
 
 **Uji band dan simulasi.** Contoh rute fiktif dapat dikirim dengan izin menampilkan notifikasi. Selama simulasi, layanan sementara menjaga proses berjalan saat layar terkunci. Pengguna bisa menghentikan simulasi. Jika izin baca sudah pernah diberikan, membuka simulasi tidak mencabutnya.
 
